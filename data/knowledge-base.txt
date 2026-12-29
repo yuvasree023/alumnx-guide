@@ -1,0 +1,513 @@
+﻿ALUMNX AI LABS   Company and Program Overview
+ Alumnx AI Labs logo 
+
+COMPANY & PROGRAM OVERVIEW
+Alumnx AI Labs
+Learn AI by building it. Get hired for it.
+Inside this document
+1   About Alumnx AI Labs
+2   About Vijender Pochampally
+3   Our programs and curriculum
+4   AI and ML career advice
+5   Projects and success stories
+6   FDE Talent Hunt
+alumnx.com   ·   support@alumnx.com   ·   +91 99490 14298
+5th Floor, CS Coworking Spaces, Whitefields, Kondapur, Hyderabad, Telangana 500084
+1.  About Alumnx AI Labs
+Alumnx AI Labs is a Hyderabad-based AI training and applied-AI company founded by Vijender Pochampally (IIT Guwahati alumnus, 20+ years in technology). We run practitioner-led programs for engineers and senior professionals, weekly hands-on workshops, corporate AI training and a jobs board, and we build real AI products alongside the people we teach.
+Why we exist
+After the generative AI boom, the same pattern kept showing up. Everyone agreed AI was transformative, yet very few people felt equipped to build with it, evaluate it or lead with it. The market offered two extremes: technical bootcamps built for developers, and executive seminars that left people with frameworks and buzzwords but no practical capability.
+Our belief
+To lead in the AI era you have to be a builder, not just a consumer of AI reports. True understanding comes from building, not from listening.
+	
+
+What we believe
+* Builders, not just thinkers. Every participant leaves with working AI solutions they built themselves, not slides.
+* Taught by someone who ships. Our instructor builds AI products today and teaches what he practises.
+* Structure helps working professionals. Daily live sessions, daily support and daily assessments keep learners consistent.
+* Outcomes you can show. What you build and can explain is what helps in interviews and on the job.
+What we do
+Area
+	What it is
+	Programs
+	Our flagship AI FDE Accelerator (a live 6-week program in two plans) and Personalised AI Mentorship for senior professionals. See section 3.
+	FDE Talent Hunt
+	A free, solo, one-week challenge to build an AI agent. Top performers win a paid internship or a personal referral. See section 6.
+	Applied AI projects
+	We build working AI systems in vision, agents, RAG and automation, and bring that experience into the classroom. See section 5.
+	Corporate AI training
+	Hands-on generative AI and agentic AI workshops for companies, from executive awareness to developer upskilling. Onsite in Hyderabad or online, with custom workshops built on a team’s own tools and use cases.
+	Workshops and events
+	Hands-on workshops in Hyderabad and online on topics such as RAG, agents, MCP, Claude automations and spec-driven development. Past events include a 4-hour AI workshop for entrepreneurs and business leaders in Hyderabad (28 Nov 2026).
+	Jobs board
+	Curated AI, data science and software jobs from startups, corporates and alumni networks at alumnx.com/jobs, with a Post a Job flow for recruiters.
+	Content
+	Practical guides on generative AI, agents, RAG and AI careers at alumnx.com/blog.
+	
+
+Contact
+Website
+	alumnx.com
+	Email
+	support@alumnx.com
+	Phone / WhatsApp
+	+91 99490 14298
+	Office
+	5th Floor, CS Coworking Spaces, Whitefields, Kondapur, Hyderabad, Telangana 500084
+	2.  About Vijender Pochampally
+Founder and CEO, Alumnx AI Labs. Primary instructor of all our programs.
+20+
+years in technology
+	IIT Guwahati
+B.Tech
+	SIBM Pune
+MBA
+	
+
+Background
+Vijender holds a B.Tech from IIT Guwahati and an MBA from Symbiosis Institute of Business Management, Pune, which gives him both technical depth and business sense. His 20+ year career runs from software engineering at TCS and Infosys, through enterprise consulting at Deloitte, to leading Engineering and Data Science at high-growth product companies including BuzzBoard and HighRadius.
+In 2024 he stepped away from a Director-level role to found Alumnx AI Labs. He saw a gap nobody was filling: people needed a place to actually build with AI, not just read about it. Since then he has shipped AI products including AgriGPT, run upskilling programs for corporate teams and working professionals, and designed our programs from the ground up.
+He teaches what he practises, and practises what he teaches.
+	
+
+His role in every program
+* Teaches the live sessions. The weekday evening sessions in the Accelerator are live with Vijender.
+* Reviews your work. In the FDE Talent Hunt, participants get live reviews with Vijender.
+* Placement support. Vijender personally supports deserving candidates with placement guidance, mock interviews and referrals (details in section 3).
+* Mentors senior professionals one-on-one. The Personalised AI Mentorship is built around personal sessions with him.
+* Brings real-world context. Lessons come from what teams actually run into while implementing AI: the wins, the surprises and the mistakes worth avoiding.
+Connect
+LinkedIn: linkedin.com/in/vijenderp
+3.  Our programs and curriculum
+We run three offerings: the AI FDE Accelerator in two plans, and the Personalised AI Mentorship for senior professionals.
+Program
+	Who it is for
+	Fee (per participant)
+	AI FDE Accelerator (Standard)
+	Engineers with 1 to 8 years of experience moving into AI and FDE roles
+	₹20,060 incl. GST
+(₹17,000 + 18% GST)
+	AI FDE Accelerator with Placement Support
+	Everything in Standard, plus placement training, mock interviews and Vijender’s placement support for deserving candidates
+	₹25,000 incl. GST
+(₹21,186 + 18% GST)
+	Personalised AI Mentorship
+	Senior professionals who want one-on-one guidance on AI
+	₹1,25,000
+(₹1,05,932 + 18% GST)
+	
+
+3.1  AI FDE Accelerator
+A live 6-week program for FDEs and AI engineers, from early career to senior, with 1 to 8 years of experience. No prior AI experience is needed, but you should be comfortable programming. You learn the skills a Forward Deployed Engineer (FDE) uses with customers: LLM APIs, agents, RAG, MCP, evaluation, security and deployment.
+18 Jan to 26 Feb 2027
+6 weeks, live
+	9 to 10 PM IST
+live sessions with Vijender, Mon to Fri
+	11 AM to 4 PM IST
+hands-on project sessions, Saturdays
+	
+
+How the week works
+When
+	What happens
+	Every day
+	Short self-paced videos on the day’s topic, so you can learn at your own time.
+	Mon to Fri, 9 to 10 PM IST
+	Live session with Vijender: the day’s core AI topic, concepts plus hands-on practicals.
+	Mon to Fri, 7:30 to 8 PM IST
+	Daily assessment and interview prep.
+	Mon to Fri, 11 AM to 1 PM and 5 to 7 PM IST
+	TA support for doubts and debugging.
+	Saturday, 11 AM to 4 PM IST
+	Hands-on project session. You build the AI Orchard Agent, an AI agent with computer vision, over the six Saturdays. Demo day is Saturday 27 Feb 2027.
+	
+
+Plan for about 4 to 5 hours per weekday, including the self-paced videos.
+Curriculum, week by week
+Week
+	Theme and dates
+	Daily topics (Mon to Fri)
+	Weekly project and Saturday
+	Week 1
+	Generative AI & LLM Foundations
+Jan 18 – Jan 22, 2027
+	• What is AI FDE Role? Key expectations of an AI FDE in the industry
+• AI & LLM Foundations
+• Underlying architecture of LLMs
+• Build a GenAI application using LLM APIs
+• Build and Deploy a Chatbot powered by LLM APIs
+	The eCommerce Chatbot
+Sat: AI Orchard Agent. project kickoff, the agent architecture and simulator setup
+	Week 2
+	Building AI Agents
+Jan 25 – Jan 29, 2027
+	• AI Agents | AI Agents versus Agentic AI Applications
+• Agent Frameworks | Build Agents using LangChain, LangGraph
+• Agent Frameworks | Build Agents using CrewAI, Google ADK and Agno
+• Agent Observability
+• Agent Evals
+	The Pet Store WhatsApp Agent
+Sat: AI Orchard Agent. camera data collection for the computer vision (fruit-detection) model
+	Week 3
+	Agentic Applications in Production
+Feb 1 – Feb 5, 2027
+	• Agent Memory | Deploy your AI Agent
+• Building AI applications using Multiple Agents
+• AI Coding Agents | Harness Engineering and Loop Engineering
+• Spec Driven Development (SDD)
+• AI Security and Guardrails | Build reliable Agentic AI Applications
+	The Agentic App
+Sat: AI Orchard Agent. the mission-planner agent runs a survey in the simulator, with a human approval step
+	Week 4
+	Retrieval-Augmented Generation (RAG)
+Feb 8 – Feb 12, 2027
+	• Retrieval Augmented Generation (RAG)
+• Vector Embeddings in RAG | Vector Databases
+• Multi Modal RAG | Multi Modal embedding Models
+• RAG chunking strategies
+• RAG with persistent memory | Deploy a RAG application
+	The RAG Chatbot
+Sat: AI Orchard Agent. the harvest knowledge base, and the computer vision (fruit-detection) model
+	Week 5
+	Enterprise Knowledge Systems
+Feb 15 – Feb 19, 2027
+	• RAG Evals
+• RAG Observability
+• Advanced RAG | Graph RAG | Agentic RAG
+• Hybrid RAG | Build and Deploy a RAG pipeline
+• Security in RAG applications
+	The Knowledge Base
+Sat: AI Orchard Agent. evaluate the harvest knowledge base, full agent run in the simulator
+	Week 6
+	Tool Integration with MCP
+Feb 22 – Feb 26, 2027
+	• Model Context Protocol (MCP) | Basics of MCP
+• Build a local MCP Server and connect to Claude
+• Build and deploy a remote MCP Server
+• Connecting AI Agents with MCP Servers
+• Secure your MCP Server
+	The MCP Toolbox
+Sat: Demo day: your AI Orchard Agent plans a survey of a farm, finds the ripe fruit and produces the harvest report
+	
+
+The weekly projects are built during the week, and the Saturday sessions build one larger capstone, the AI Orchard Agent. By demo day your agent plans a survey of a farm, finds the ripe fruit and produces a harvest report.
+What you will be able to do
+* Build and deploy GenAI applications and chatbots on the Gemini, Claude and OpenAI APIs.
+* Design AI agents with LangChain, LangGraph, CrewAI, Google ADK and Agno, and add observability (LangSmith) and evals (Ragas).
+* Ship multi-agent applications with memory, guardrails and security, using Spec Driven Development with AI coding agents.
+* Build RAG systems with vector databases, chunking strategies, hybrid and graph/agentic RAG, and evaluate and secure them.
+* Build local and remote MCP servers, connect agents to them and secure them.
+* Explain your design decisions clearly, which is the skill interviews and customers test.
+The two plans
+
+
+	Standard (₹20,060 incl. GST)
+	With Placement Support (₹25,000 incl. GST)
+	Full 6-week live curriculum and daily live sessions
+	Yes
+	Yes
+	Daily self-paced videos and TA support
+	Yes
+	Yes
+	Saturday sessions and the AI agent project, with certificate
+	Yes
+	Yes
+	Daily assessment and interview prep
+	Yes
+	Yes
+	Placement training and mock interviews
+	No
+	Yes
+	Placement support from Vijender for deserving candidates
+	No
+	Yes
+	Personal referral from Vijender for the top 10 graduates
+	Yes
+	Yes
+	
+
+An honest note on jobs
+We do not guarantee a job. What we do guarantee is the work: you leave with real projects you built and can explain, and the support above to get them in front of the right people.
+	3.2  Personalised AI Mentorship for Senior Professionals
+An application-only program for senior professionals who want one-on-one guidance from Vijender on using AI in their role and organisation. It is limited to 5 leaders per cohort.
+₹1,25,000
+per participant (₹1,05,932 + 18% GST)
+	5 leaders
+per cohort, by application
+	6 months
+priority support
+	
+
+What is included
+* Personalised one-on-one mentorship sessions with Vijender.
+* A bespoke AI implementation roadmap for your organisation.
+* Warm referrals and introductions to CXOs, founders and investors.
+* Priority support over WhatsApp and email for 6 months.
+* Career and personal brand guidance for AI thought leadership.
+Who it is for
+CXOs, VPs, heads of departments, business unit leaders and senior managers across any function or industry, who need to move from AI-curious to AI-confident. No prior AI or technical experience is needed. Everything is explained in business language.
+3.3  How we are different
+Plenty of courses teach AI concepts. We are built around two things that usually get left out.
+1. Practical projects and hands-on experience
+* A project every week. Participants build and deploy a working project each week: an eCommerce chatbot, a pet store WhatsApp agent, a multi-agent application, a RAG chatbot, a knowledge base and an MCP toolbox.
+* A capstone every Saturday. On top of the weekly projects, one larger AI agent with computer vision is built across the six Saturday sessions and demoed on the last day.
+* Practicals every weekday. Each day’s topic comes with hands-on practice, so the learning is in your hands, not just on slides.
+* Real tools and real deployment. You work with the same frameworks and cloud services used in industry, and you deploy what you build so others can use it.
+* Projects we build ourselves. Our own team builds real AI systems (section 5), and that experience shapes what is taught.
+2. Placement support by Vijender for deserving candidates
+* Placement training and mock interviews in the plan with Placement Support.
+* Daily interview prep (7:30 to 8 PM IST) built into every plan.
+* Personal referrals. The top 10 graduates of each cohort receive a personal referral from Vijender for jobs in startups and corporates.
+* A jobs board. Alumni and learners can see curated AI and software jobs from startups, corporates and alumni networks at alumnx.com/jobs.
+* Placement for those who earn it. Support goes to deserving candidates: people who put in the work, complete the projects and can explain what they built.
+4.  AI and ML career advice
+Practical advice for people planning a career in AI, drawn from what we see in the market, in hiring and in our classrooms. It is general guidance, not a promise of any outcome.
+4.1  Know the roles
+The titles overlap, and companies use them loosely. These are the four roles people most often confuse:
+Role
+	Main focus
+	Typical tools
+	AI engineer
+	Builds applications on top of existing models: chatbots, agents, RAG, tool integrations.
+	LLM APIs, LangChain / LangGraph, vector databases, MCP, Python, cloud
+	ML engineer
+	Trains, optimises and deploys machine learning models at scale.
+	PyTorch / TensorFlow, MLOps, data pipelines, model serving
+	Data scientist
+	Analyses data, builds statistical and predictive models, informs decisions.
+	Python, SQL, statistics, notebooks, visualisation
+	Forward Deployed Engineer (FDE)
+	A software engineer who builds and deploys AI inside a customer’s real workflows and systems.
+	Everything an AI engineer uses, plus customer communication and delivery
+	
+
+Which one to aim for? If you are a software engineer, the fastest path is usually AI engineer, and from there into FDE or solutions roles. ML engineer and data scientist roles lean more on mathematics and data, and are a good fit if that is where your strengths are.
+4.2  What is an FDE and why it is a strong path
+An FDE works directly with a customer or business team to build, deploy and maintain AI solutions in their environment. Instead of shipping one generic product, an FDE adapts large language models, retrieval systems and agents to one organisation’s data, systems and constraints.
+* Works with the customer to understand the problem and decide whether AI is the right tool.
+* Builds prototypes quickly with LLM APIs, RAG and agents.
+* Connects AI to existing systems, often through APIs or MCP servers.
+* Evaluates quality, adds security and guardrails, and deploys to production.
+* Takes what is learned in the field back to the core product team.
+It rewards people who can both code and communicate, which is why it is a good fit for engineers with a few years of experience.
+4.3  A practical roadmap for software engineers
+1. Get comfortable with LLM APIs. Understand tokens, context windows, prompting and structured outputs. Build a small chatbot on a real API.
+2. Learn RAG. Embeddings, vector databases, chunking and retrieval. Build something that answers questions from your own documents.
+3. Learn agents and tool calling. Agents versus workflows, frameworks, memory, and when not to use an agent.
+4. Learn evaluation, observability and security. This is what separates a demo from a product: evals, tracing, guardrails and prompt-injection defence.
+5. Learn MCP and integrations. Connect agents to real tools and data sources.
+6. Deploy everything. A deployed link beats a notebook. Learn basic cloud deployment.
+7. Build a portfolio and write about it. Two or three solid projects, each with a README that explains the problem, the design and the trade-offs.
+4.4  Projects that get you noticed
+Hiring managers look for what you built, why you built it that way and what you would change. Good projects:
+* Solve a real problem. A tool for a real clinic, researcher or small business beats a generic chatbot clone.
+* Show the whole system. Ingestion, retrieval, evaluation, deployment and monitoring, not only a prompt.
+* Include evidence. A short evaluation (even 30 test questions) shows engineering maturity.
+* Are deployed. A live link, a short demo video and a clear README.
+* Show variety. For example one agent project, one RAG project and one project that uses vision or data.
+4.5  Learning while working full time
+* Fix a schedule and protect it. Even 60 to 90 focused minutes a day compounds. Consistency beats occasional long weekends.
+* Learn by shipping. Pick one project and learn only what it needs.
+* Use live sessions and deadlines. Structure helps, which is why our programs run daily at fixed times with daily assessments.
+* Apply it at work. Automating one boring task at your current job is a project and a story you can tell in interviews.
+* Learn in public. Share what you built and learned on LinkedIn or GitHub.
+4.6  Interview preparation
+* Be ready to explain every project. Why this model, why this chunk size, how did you evaluate it, what failed.
+* Know the fundamentals. How LLMs work at a high level, embeddings, RAG versus fine-tuning, and agent failure modes.
+* Practise system design for AI. Latency, cost, evaluation, guardrails and monitoring.
+* Do mock interviews. Explaining out loud is a different skill from building.
+* Communicate with non-engineers. For FDE roles this matters as much as the code.
+4.7  Common mistakes
+* Tutorial hopping. Watching many courses without building anything of your own.
+* Skipping evaluation. A demo that works on three examples is not a system.
+* Chasing every new framework. Learn the underlying ideas; frameworks change.
+* Treating RAG and fine-tuning as the same. RAG adds knowledge at query time. Fine-tuning changes model behaviour. Most business problems start with RAG.
+* Ignoring security. Prompt injection and data leakage are real risks in production.
+* Waiting until you feel ready. Apply while you build. Projects and interviews teach faster than preparation alone.
+4.8  Advice by career stage
+Stage
+	Focus
+	Students and freshers
+	Strong programming and fundamentals, one or two deployed projects, and a visible GitHub. Internships and open-source count.
+	Early-career engineers (1 to 3 years)
+	Move quickly from tutorials to deployed projects. Pair what you do at work with AI, and target AI engineer or associate FDE roles.
+	Mid and senior engineers (4 to 8+ years)
+	You already have the engineering depth. Add LLM, agent, RAG and MCP skills, and position yourself for FDE, solutions and AI lead roles.
+	Senior leaders and managers
+	Learn enough to evaluate proposals, challenge vendors and build a small working solution yourself. Business-language learning and one hands-on project are more useful than a long theory course.
+	
+
+Not sure where you fit?
+Message us on WhatsApp at +91 99490 14298 or write to support@alumnx.com and we will point you to the right starting point.
+	5.  Projects and success stories
+We learn by building, and we build real systems. These are the projects our team is working on right now. They span agents, retrieval, quantitative finance, computer vision and hardware, which is the same range our learners are prepared for.
+#
+	Project
+	Domain
+	1
+	WhatsApp agent for a pet vet clinic
+	Conversational agents, image understanding
+	2
+	Research Q&A over hundreds of PDFs
+	Retrieval-augmented generation (RAG)
+	3
+	Algorithmic trading: rule-based stock screening and backtesting
+	Quantitative finance
+	4
+	Capacitor label checking and counting on a conveyor belt
+	Computer vision, hardware and software
+	5
+	Autonomous solar-powered drone for farm yield detection
+	Computer vision, autonomy, robotics
+	
+
+5.1  WhatsApp agent for a pet vet clinic
+An AI assistant on WhatsApp that helps pet owners and connects them to a real person when needed.
+Pet owners message the clinic on WhatsApp with questions about a sick pet. The agent answers common queries, accepts photos of the pet or the problem (a rash, a wound, a swollen paw) and can book an appointment so the owner can talk to a real human agent when the situation needs one.
+Key ingredients
+	
+
+	Technology
+	LLM agent with tool calling, WhatsApp messaging, image understanding (vision-capable model), appointment scheduling and a human hand-off.
+	What it demonstrates
+	Production-style agent design: understanding a customer’s need, using images as input, taking an action (booking) and knowing when to hand over to a person. This is the same pattern as the Pet Store WhatsApp Agent that learners build in Week 2 of the Accelerator.
+	
+
+5.2  Research Q&A over hundreds of PDFs
+A RAG system that lets researchers ask questions across a large library of papers.
+Researchers have hundreds of PDFs and little time to read them all. This system ingests the documents, breaks them into searchable passages and answers questions in plain language based on what the documents actually say, so a researcher can find the right paper and passage quickly.
+Key ingredients
+	
+
+	Technology
+	Document ingestion and chunking, embeddings, a vector database, retrieval and an LLM for answers, with evaluation of retrieval quality and answer faithfulness.
+	What it demonstrates
+	Retrieval at scale. Chunking choices, evaluation and grounding answers in source documents decide whether such a system is trustworthy. The same skills are taught in Weeks 4 and 5 of the Accelerator.
+	
+
+5.3  Algorithmic trading: rule-based screening and backtesting
+Find stocks that meet defined rules, then test the rules on historical data before trusting them.
+The system screens stocks against a set of rules (for example momentum or mean-reversion conditions) and then back-tests those rules on historical market data, reporting how the strategy would have performed, including costs.
+Key ingredients
+	
+
+	Technology
+	Market data pipelines, feature engineering and technical indicators, a backtesting engine and performance metrics. Python throughout.
+	What it demonstrates
+	Disciplined, data-driven experimentation: define a rule, test it honestly, and measure it. This is a research and education project and not investment advice.
+	
+
+5.4  Capacitor label checking and counting with computer vision
+A vision system on a conveyor belt for a capacitor manufacturing company.
+As capacitors move along a conveyor belt, cameras read and verify the label on each one and count the units as they pass into the box. This replaces manual checking and counting and catches mislabelled parts early.
+Key ingredients
+	
+
+	Technology
+	Computer vision (detection and text reading on labels), counting logic, conveyor hardware integration and software that coordinates both. A hardware and software fusion project.
+	What it demonstrates
+	Vision in the real, messy world of a factory floor: lighting, speed, accuracy and integration with physical equipment. It shows that AI engineering is not only software.
+	
+
+5.5  Autonomous solar-powered drone for farm yield detection
+A drone that flies over a farm and estimates yield using computer vision.
+The drone surveys a farm, detects the crop and estimates how much yield to expect. We are extending it to fly autonomously and to explore a field on its own, and we are working on a solar-powered design for longer flight time.
+Key ingredients
+	
+
+	Technology
+	Computer vision for detecting and counting produce, autonomous flight and exploration, and solar power for endurance.
+	What it demonstrates
+	Autonomy plus perception. A smaller version of this idea, the AI Orchard Agent, is the capstone our Accelerator learners build every Saturday: an AI agent with computer vision that plans a survey of a farm and finds the ripe fruit.
+	
+
+5.6  Success stories
+Stories from our alumni, in their own words. They are individual outcomes and not a guarantee of results.
+Deepanshu Sonwane   Artificial Intelligence Engineer, DataBeat
+“The daily structure and hands-on projects gave me the skills to build real AI systems, and helped me move into an AI Engineer role.”
+Sravan Kumar Potharaju   SDE 1, SuperPe Marketplace Private Limited
+“Learning with live sessions and daily assessments kept me consistent, and the practical focus helped me land my SDE role.”
+Sai Santhosh Mandava   SDE, EPAM
+“The program covered what the industry actually uses, from fundamentals to building and shipping projects. It prepared me well for my role at EPAM.”
+Sowjanya   GenAI Architect
+“The program gave me a complete picture of how AI systems are built end-to-end, from prompt engineering to production APIs. I transitioned into a GenAI Architect role within months.”
+Naveen Hemanth   Frontend Developer, Tradl AI (7.2 LPA)
+“Placed at Tradl with 7.2 LPA while I was still in engineering. The program gave me real skills I could show on Day 1.”
+Vamsi Vardhan   Full Stack AI Engineer, Tradl
+“The 5-week structure covering AI, React, Python and FastAPI together was unlike anything else. I built a production app and landed the role.”
+Vishal Pund   AI Engineer, Pi-Labs
+“This program is structured exactly the way industry works: AI with real tools, a real backend, and a real frontend. Pi-Labs hired me because I could ship from Day 1.”
+Ramu Nukavarapu   Python Developer, GlobalData Plc
+“I’d tried learning Python before but never finished anything real. The daily structure of videos, live sessions and an assessment every evening kept me consistent and I landed at GlobalData.”
+Saathvik Sheerla   GATE Qualifier, IIT Hyderabad and IIT Madras
+“Cracked GATE and landed opportunities in CSE at IIT Hyderabad and CSE at IIT Madras. The structured daily learning and assessment sessions were key to my preparation.”
+
+
+What the stories have in common
+Daily structure. Live sessions, videos and a daily assessment kept learners consistent.
+Hands-on projects. They arrived at interviews with working projects they could show and explain.
+Industry tools. They learned the tools hiring teams actually use.
+	6.  FDE Talent Hunt
+A free, solo challenge from Alumnx AI Labs for engineers who want to become Forward Deployed Engineers. You get a problem statement and build one AI agent to solve it. The best submissions win a paid internship at Alumnx AI Labs or a personal referral from Vijender.
+Free
+solo challenge
+	28 Dec 2026
+hunt starts, 8 PM IST
+	3 Jan 2027
+submission deadline, 23:59:59 IST
+	
+
+Prizes
+Rank
+	What you get
+	Ranks 1 and 2
+	A paid 2-month FDE internship at Alumnx AI Labs. The 2 interns are announced by 6 January.
+	Ranks 3 to 5
+	A personal referral from Vijender (IIT Guwahati, 20+ years in IT).
+	Top 10
+	Interview calls.
+	
+
+How to participate
+There are seven steps. The first four are actions for you and the last three are what we do.
+Step
+	What happens
+	1. Register
+	Fill in the registration form with your details: name, phone, email, LinkedIn and previous similar projects.
+	2. Join the WhatsApp community
+	Join the official group. The problem statement is pinned there. You also get daily touchpoints, doubt resolution and updates.
+	3. Submit your approach
+	Share your architecture and approach for the problem statement through the approach form. If you are eligible, you will receive an API key from us.
+	4. Submit deliverables
+	Submit your GitHub repository URL, deployed application URL and a 2 to 3 minute explanation video through the deliverables form, before the deadline. All three are mandatory.
+	5. Review feedback
+	Review feedback is sent to you by email.
+	6. Interview calls
+	The top 10 get an interview call.
+	7. Results
+	The 2 interns are announced by 6 January. Three participants get a personal referral from Vijender.
+	
+
+Deliverables
+Individual participation. All three deliverables are mandatory.
+* GitHub repository URL. Public, or add us as a collaborator if private.
+* Deployed application URL. A link we can open and test.
+* Explanation video (2 to 3 minutes). A walkthrough of what you built and how. It should be viewable by anyone with the link.
+Mentoring during the hunt
+* Daily touchpoint session. A live check-in with Vijender every day.
+* FDE career counselling. Guidance on building your FDE career.
+* Doubt resolution. Ask anytime in the WhatsApp group.
+* Live reviews with Vijender. Your work is reviewed by someone with 20+ years in IT.
+Why join
+* It is free and you can finish it in a week.
+* You build something real that goes straight into your portfolio.
+* You get feedback from an experienced engineer and entrepreneur.
+* It is a direct route to a paid internship at Alumnx AI Labs or a referral from Vijender.
+
+
+Join the hunt
+Page and registration: alumnx.com/fde-talent-hunt
+Questions: WhatsApp +91 99490 14298 or support@alumnx.com
+	
+
+alumnx.com  ·  support@alumnx.com  ·  +91 99490 14298Page
