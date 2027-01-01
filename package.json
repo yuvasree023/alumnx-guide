@@ -2,17 +2,15 @@
   "name": "alumnx-guide",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "next dev -p 3000",
-    "build": "next build",
-    "start": "next start -p 3000",
+    "dev": "node dev-server.js",
+    "start": "node dev-server.js",
     "ingest": "node scripts/ingest.mjs"
   },
   "dependencies": {
-    "next": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "@libsql/client": "latest",
-    "mammoth": "latest"
-  }
+    "@libsql/client": "^0.18.0",
+    "mammoth": "^1.13.1"
+  },
+  "engines": { "node": ">=20" }
 }

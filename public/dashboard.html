@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Alumnx Guide — Analytics</title>
+<style>
+  :root{--wa-green-light:#128C7E;--ink:#111B21;--muted:#667781;--line:#E4E4E4}
+  *{box-sizing:border-box}
+  body{margin:0;background:#F0F2F5;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .dash{max-width:980px;margin:0 auto;padding:26px 18px 60px}
+  h1{font-size:22px;margin:0 0 4px}
+  .sub{color:var(--muted);font-size:13px;margin-bottom:20px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:22px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .card .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+  .card .v{font-size:24px;font-weight:700;margin-top:6px}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:16px}
+  .panel h2{font-size:14px;margin:0 0 12px}
+  .bar{display:flex;align-items:center;gap:10px;margin-bottom:8px;font-size:13px}
+  .bar .label{width:140px;color:#3B4A54}
+  .bar .track{flex:1;background:#F0F2F5;border-radius:6px;height:16px;overflow:hidden}
+  .bar .fill{height:100%;background:var(--wa-green-light)}
+  .bar .num{width:54px;text-align:right;color:var(--muted);font-size:12px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{text-align:left;padding:7px 8px;border-bottom:1px solid #F0F0F0}
+  th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.3px}
+  .back{display:inline-block;margin-bottom:16px;font-size:13px;color:var(--wa-green-light);text-decoration:none}
+  .empty{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="dash">
+  <a class="back" href="/">← Back to the chat</a>
+  <h1>Analytics</h1>
+  <div class="sub">What people ask, how the answers landed, and what it costs.</div>
+
+  <div class="cards" id="cards"></div>
+
+  <div class="panel">
+    <h2>Question types</h2>
+    <div id="categories"></div>
+  </div>
+
+  <div class="panel">
+    <h2>Sentiment — feedback the user gave</h2>
+    <div id="sentHuman"></div>
+    <h2 style="margin-top:18px">Sentiment — inferred by the agent</h2>
+    <div id="sentAi"></div>
+  </div>
+
+  <div class="panel">
+    <h2>Token spend by stage</h2>
+    <table><thead><tr><th>Stage</th><th>Calls</th><th>Input</th><th>Output</th><th>Cost</th></tr></thead><tbody id="stages"></tbody></table>
+  </div>
+
+  <div class="panel">
+    <h2>Conversations</h2>
+    <table><thead><tr><th>Session</th><th>Messages</th><th>Cost</th><th>Last activity</th></tr></thead><tbody id="convs"></tbody></table>
+  </div>
+</div>
+
+<script>
+function bars(el, rows) {
+  if (!rows.length) { el.innerHTML = '<p class="empty">Nothing yet.</p>'; return; }
+  const max = Math.max(1, ...rows.map(r => r.n));
+  el.innerHTML = rows.map(r => {
+    const pct = Math.round((r.n / max) * 100);
+    return '<div class="bar"><div class="label">' + r.name.replaceAll('_',' ') + '</div>' +
+      '<div class="track"><div class="fill" style="width:' + pct + '%"></div></div>' +
+      '<div class="num">' + r.n + '</div></div>';
+  }).join('');
+}
+
+fetch('/api/dashboard').then(r => r.json()).then(d => {
+  if (d.error) { document.getElementById('cards').innerHTML = '<p class="empty">' + d.error + '</p>'; return; }
+  document.getElementById('cards').innerHTML = [
+    ['Conversations', d.totals.conversations],
+    ['Input tokens', d.totals.inputTokens.toLocaleString()],
+    ['Output tokens', d.totals.outputTokens.toLocaleString()],
+    ['Estimated cost', d.totals.costLabel],
+  ].map(([k,v]) => '<div class="card"><div class="k">' + k + '</div><div class="v">' + v + '</div></div>').join('');
+
+  bars(document.getElementById('categories'), d.categories);
+  bars(document.getElementById('sentHuman'), d.sentiment.filter(s => s.source === 'human'));
+  bars(document.getElementById('sentAi'), d.sentiment.filter(s => s.source === 'ai'));
+
+  document.getElementById('stages').innerHTML = d.stages.map(s =>
+    '<tr><td>' + s.stage + '</td><td>' + s.calls + '</td><td>' + s.inputTokens.toLocaleString() +
+    '</td><td>' + s.outputTokens.toLocaleString() + '</td><td>' + s.costLabel + '</td></tr>').join('')
+    || '<tr><td colspan="5" class="empty">Nothing yet.</td></tr>';
+
+  document.getElementById('convs').innerHTML = d.conversations.map(c =>
+    '<tr><td style="font-family:monospace;font-size:11px">' + c.id.slice(0,8) + '</td><td>' + c.messages +
+    '</td><td>' + c.costLabel + '</td><td>' + (c.lastAt ? new Date(c.lastAt).toLocaleString() : '—') + '</td></tr>').join('')
+    || '<tr><td colspan="4" class="empty">Nothing yet.</td></tr>';
+});
+</script>
+</body>
+</html>

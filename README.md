@@ -29,13 +29,13 @@ chat UI (app/page.js)
 
 | Layer | Choice |
 | --- | --- |
-| UI | Next.js App Router, plain CSS, WhatsApp palette |
+| UI | One HTML page, vanilla JS and plain CSS in the WhatsApp palette (no framework, no build step) |
 | Model | Gemini (`GEMINI_MODEL`, default `gemini-3.5-flash-lite`) |
 | Retrieval | Gemini embeddings + cosine similarity over chunks stored in the database |
 | Resume parsing | Gemini reads PDFs directly; DOCX is text-extracted with mammoth |
 | Jobs | Alumnx Jobs MCP (`search_jobs_by_resume`, `search_jobs_by_keyword`, `match_jobs`) — never `post_job` |
 | State | libSQL / Turso (SQLite-compatible) for conversations, feedback, ledger, profiles, chunks |
-| Hosting | Vercel |
+| Hosting | Vercel, as Node functions; the same handlers run locally with `npm run dev` |
 
 ## Run it locally
 
@@ -45,6 +45,9 @@ cp .env.example .env.local        # then fill in the values
 npm run ingest                    # builds the knowledge-base index
 npm run dev                       # http://localhost:3000
 ```
+
+There is no build step: `dev-server.js` serves `public/` and routes `/api/*` to the same
+handlers that the deployed functions use, so what runs locally is what runs in production.
 
 `.env.local` needs:
 
@@ -64,6 +67,10 @@ the deployed bundle, and not in the demo video.
 | `POST /api/feedback` | `{conversationId, messageId, value}` where value is `happy`, `neutral` or `not_happy`. |
 | `GET /api/dashboard` | Aggregates: categories, sentiment by source, stage costs, conversations. |
 | `GET /api/health` | Whether the key, the MCP link and the index are in place. |
+
+Files: `public/index.html` (chat), `public/dashboard.html` (analytics), `api/*.js` (the four
+functions), `lib/` (agent logic: db, gemini, retrieval, mcp, resume, pricing, handlers),
+`scripts/ingest.mjs` (index builder), `data/knowledge-base.txt` (their document).
 
 ## Notes on the choices
 
