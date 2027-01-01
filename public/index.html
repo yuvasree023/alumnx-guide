@@ -104,6 +104,13 @@ function addJobs(b, jobs) {
     l2.className = 'l2';
     l2.textContent = [j.mode, j.location, j.experience].filter(Boolean).join(' · ');
     d.appendChild(l2);
+    if (j.unpaid) {
+      const warn = document.createElement('div');
+      warn.className = 'why';
+      warn.style.color = '#B45309';
+      warn.textContent = 'unpaid role — check the posting before applying';
+      d.appendChild(warn);
+    }
     if (j.matchedSkills && j.matchedSkills.length) {
       const why = document.createElement('div');
       why.className = 'why';
