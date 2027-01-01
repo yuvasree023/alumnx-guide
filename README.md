@@ -63,7 +63,7 @@ the deployed bundle, and not in the demo video.
 
 | Route | What it does |
 | --- | --- |
-| `POST /api/chat` | One turn. JSON `{conversationId, message}` or multipart with `file`. |
+| `POST /api/chat` | One turn. JSON `{conversationId, message}`, plus `file: {filename, mimeType, base64}` when a resume is attached. |
 | `POST /api/feedback` | `{conversationId, messageId, value}` where value is `happy`, `neutral` or `not_happy`. |
 | `GET /api/dashboard` | Aggregates: categories, sentiment by source, stage costs, conversations. |
 | `GET /api/health` | Whether the key, the MCP link and the index are in place. |
